@@ -27,6 +27,7 @@ Follow these rules in addition to CONTRIBUTING.md:
 - An imported code example can contain `{attribute}` placeholders. The build replaces them with the version's values. Do not replace them with literal values.
 - Do not change `.vale.ini` or the files in `.vale/` to silence an alert, unless the user asks. If you think a rule is wrong, tell the user.
 - When you are unsure how to write something, follow the pattern of the neighboring pages.
+- When you write a PR description, follow `.github/pull_request_template.md`.
 
 ## Versions
 
